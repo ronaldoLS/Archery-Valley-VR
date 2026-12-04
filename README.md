@@ -26,3 +26,7 @@ I built this as a personal project for Unity Learn’s VR Development pathway an
 1. Install Unity **6000.4.6f1** in Unity Hub. Add Android Build Support with the SDK, NDK and OpenJDK modules if you plan to build for Quest.
 2. Add the cloned repository root to Unity Hub and let Unity resolve the [packages](Packages/manifest.json), which include XR Interaction Toolkit 3.4.1, URP 17.4.0, Oculus XR Plugin 4.5.4 and OpenXR 1.16.1.
 3. Open the [archery scene](Assets/Scenes/Create-with-VR-Starter-Scene.unity). Use a configured headset to try the interactions.
+
+## Screenshots
+
+[View screenshots of the archery range](https://github.com/ronaldoLS/rs-studio/tree/main/public/images/unity-vr/archery_valley_vr).
