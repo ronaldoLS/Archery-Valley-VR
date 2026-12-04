@@ -4,6 +4,8 @@ A VR archery prototype for Meta Quest 3, built in Unity and C#. Nock an arrow, d
 
 [Watch the Meta Quest 3 demo](https://www.youtube.com/watch?v=2lb_ajwBe4w) · [Unity Learn submission](https://learn.unity.com/submission/6aba7518edbc2a10f509f845)
 
+**C# code samples** · [Bowstring input](Assets/Scripts/PullInteraction.cs) · [Arrow nocking and release](Assets/Scripts/Arrow2.cs) · [Target scoring](Assets/Scripts/Target.cs)
+
 ## How to play
 
 1. Grab the bow and an arrow with the VR controllers. Bring the back of the arrow to the bowstring notch.
